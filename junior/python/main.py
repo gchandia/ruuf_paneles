@@ -3,12 +3,30 @@ import json
 
 
 def calculate_panels(panel_width: int, panel_height: int, 
-                    roof_width: int, roof_height: int) -> int:
+                     roof_width: int, roof_height: int) -> int:
     
-    # Implementa acá tu solución
+    if (roof_width >= panel_width and           # Asegurarse de que las dimensiones de los paneles no superen las del techo
+        roof_width >= panel_height and
+        roof_height >= panel_width and
+        roof_height >= panel_height):
+        area_techo = roof_width * roof_height
+        area_panel = panel_width * panel_height
+        return area_techo // area_panel         # Retornar la cantidad de paneles que caben en el área total
     
     return 0
 
+def calculate_panels_triangle(panel_width: int, panel_height: int, 
+                              roof_base: int, roof_height: int) -> int:
+    
+    if (roof_base >= panel_width and           # Asegurarse de que las dimensiones de los paneles no superen las del techo
+        roof_base >= panel_height and
+        roof_height >= panel_width and
+        roof_height >= panel_height):
+        area_techo = roof_base * roof_height // 2
+        area_panel = panel_width * panel_height
+        return area_techo // area_panel         # Retornar la cantidad de paneles que caben en el área total
+    
+    return 0
 
 def run_tests() -> None:
     with open('test_cases.json', 'r') as f:

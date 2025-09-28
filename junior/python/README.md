@@ -34,7 +34,8 @@ Tu solución debe pasar los siguientes casos de prueba:
 
 ## 📝 Tu Solución
 
-Explica acá
+Calcular cuántos paneles caben en el techo implica calcular cuánta área del panel (ancho x alto) cabe dentro del área del techo, que se calcula de la misma
+manera. Hay que tener cuidado nada más con que un panel que tenga dimensiones que superen las del techo, aunque tenga menor área que este, no va a caber.
 
 ---
 
@@ -42,17 +43,21 @@ Explica acá
 
 Si completaste alguno de los ejercicios bonus, explica tu solución aquí:
 
+Para implementar la solución para el techo triangular se pide el tamaño de la base y la altura del triángulo, de tal forma que se pueda calcular su área
+y revisar cuántos paneles caben. Por supuesto, también hay que tener cuidado con que las dimensiones del panel no superen la base y la altura del triángulo;
+de lo contrario, ninguno cabrá.
+
+También se puede dar las dimensiones del triángulo, la altura se puede calcular a través de Pitagoras c:
+
 ### Bonus Implementado
 *[Indica cuál bonus implementaste: Opción 1 (techo triangular) o Opción 2 (rectángulos superpuestos)]*
 
-
-
+Opción 1
 
 ### Explicación del Bonus
 *[Explica cómo adaptaste tu algoritmo para resolver el bonus]*
 
-
-
+Solo se cambia el cálculo del área del techo y la dimensión que se pide de este (base y altura)
 
 ---
 
@@ -60,3 +65,4 @@ Si completaste alguno de los ejercicios bonus, explica tu solución aquí:
 
 *[Si tuviste que tomar algún supuesto o decisión de diseño, explícalo aquí]*
 
+Se usa el supuesto de que se pasa la altura para el caso de los triángulos; como se explica en la solución, de no ser así de todas maneras se puede calcular.
